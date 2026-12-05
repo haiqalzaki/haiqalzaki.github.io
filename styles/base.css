@@ -2,6 +2,7 @@
     --base-font-size: clamp(1rem, 0.943rem + 0.286vw, 1.2rem);
     --base-margin-side-small: clamp(2rem, 0.285rem + 8.571vw, 8rem);
     --base-margin-side-large: clamp(2rem, -2rem + 20vw, 16rem);
+    --base-margin-side-xtralarge: clamp(2rem, -2rem + 20vw, 32rem);
     --base-section-hgap-xs: 1rem;
     --base-section-hgap-s: 2rem;
     --base-section-hgap-m: 4rem;
@@ -15,9 +16,13 @@
 body {
     font-size: var(--base-font-size);
     font-family: Arial, Helvetica, sans-serif; 
+    margin-right: 1rem;
+    margin-left: 1rem;
 }
 p {
     margin: 0;
+    text-align: justify;
+    hyphens: auto;
 }
 
 ul {
@@ -31,6 +36,9 @@ a {
 h2 {
     text-decoration: underline;
 }
+h3 {
+    text-align: center;
+}
 section {
     margin-top: var(--base-section-hgap-s);
     margin-bottom: var(--base-section-hgap-s);
@@ -40,17 +48,38 @@ section {
     text-align: center;
 }
 
+.my_embed_videos_block {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--base-section-hgap-xs);
+}
+.my_embed_videos_item {
+    width: clamp(320px, 17.143rem + 14.286vw, 480px);
+    height: clamp(200px, 10.357rem + 10.714vw, 320px);
+}
+
+.my_readmore_block {
+    display: flex;
+    justify-content: center;
+}
+
 /* Large phones 500px and up */
 @media only screen and (min-width: 500px) {
     body {
         margin-right: var(--base-margin-side-small);
         margin-left: var(--base-margin-side-small);
     }
+    .my_embed_videos_block {
+        justify-content: left;
+    }
 }
 /* Medium devices (landscape tablets, 768px and up) */
 @media only screen and (min-width: 768px) {
     body {
-        margin-right: var(--base-margin-side-large);
-        margin-left: var(--base-margin-side-large);
+        margin-right: var(--base-margin-side-xtralarge);
+        margin-left: var(--base-margin-side-xtralarge);
+    }
+    .my_embed_videos_block {
+        margin-bottom: var(--base-section-hgap-s);
     }
 }
