@@ -28,12 +28,16 @@ ul {
 a {
     text-decoration: none;
 }
-h1 {
+h2 {
     text-decoration: underline;
 }
 section {
     margin-top: var(--base-section-hgap-s);
     margin-bottom: var(--base-section-hgap-s);
+}
+
+.my_title {
+    text-align: center;
 }
 
 /* Large phones 500px and up */
