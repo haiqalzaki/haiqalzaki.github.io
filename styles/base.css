@@ -1,0 +1,52 @@
+:root {
+    --base-font-size: clamp(1rem, 0.943rem + 0.286vw, 1.2rem);
+    --base-margin-side-small: clamp(2rem, 0.285rem + 8.571vw, 8rem);
+    --base-margin-side-large: clamp(2rem, -2rem + 20vw, 16rem);
+    --base-section-hgap-xs: 1rem;
+    --base-section-hgap-s: 2rem;
+    --base-section-hgap-m: 4rem;
+    --base-section-hgap-l: 6rem;
+    --section-hmargin-s: 0.25rem 0 0.25rem 0;
+    --section-hmargin-m: 0.5rem 0 0.5rem 0;
+    --section-hmargin-l: 1rem 0 1rem 0;
+    --section-hmargin-bottomheavy-s: 0.25rem 0 1rem 0;
+    --section-hmargin-topheavy-s: 1rem 0 0.25rem 0;
+}
+body {
+    font-size: var(--base-font-size);
+    font-family: Arial, Helvetica, sans-serif; 
+}
+p {
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a {
+    text-decoration: none;
+}
+h1 {
+    text-decoration: underline;
+}
+section {
+    margin-top: var(--base-section-hgap-s);
+    margin-bottom: var(--base-section-hgap-s);
+}
+
+/* Large phones 500px and up */
+@media only screen and (min-width: 500px) {
+    body {
+        margin-right: var(--base-margin-side-small);
+        margin-left: var(--base-margin-side-small);
+    }
+}
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+    body {
+        margin-right: var(--base-margin-side-large);
+        margin-left: var(--base-margin-side-large);
+    }
+}
