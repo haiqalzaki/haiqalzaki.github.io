@@ -1,8 +1,8 @@
 :root {
-    --base-font-size: clamp(1rem, 0.943rem + 0.286vw, 1.2rem);
+    --base-font-size: clamp(0.9rem, 0.8143rem + 0.4286vw, 1.2rem);
     --base-margin-side-small: clamp(2rem, 0.285rem + 8.571vw, 8rem);
     --base-margin-side-large: clamp(2rem, -2rem + 20vw, 16rem);
-    --base-margin-side-xtralarge: clamp(2rem, -2rem + 20vw, 32rem);
+    --base-margin-side-xtralarge: clamp(2rem, -5.2911rem + 36.4557vw, 38rem);
     --base-section-hgap-xs: 1rem;
     --base-section-hgap-s: 2rem;
     --base-section-hgap-m: 4rem;
@@ -16,8 +16,8 @@
 body {
     font-size: var(--base-font-size);
     font-family: Arial, Helvetica, sans-serif; 
-    margin-right: 1rem;
-    margin-left: 1rem;
+    margin-right: 2rem;
+    margin-left: 2rem;
 }
 p {
     margin: 0;
